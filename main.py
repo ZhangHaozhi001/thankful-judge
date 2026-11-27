@@ -7,7 +7,7 @@ press for a single letter, addressed to the reader who reads every entry
 and is thanked by none of them.
 
 The gate asks for UTF-8 text of 1 to 1,000 Unicode code points, not only
-white space; the letter below is 956 code points.
+white space; the letter below is 960 code points.
 """
 
 import os
@@ -21,7 +21,7 @@ Nobody thanks the reader. The writers take the bow. You take the next page.
 
 So let this one be different. Let it ask for nothing, rank nothing, prove nothing. Let it simply say: your attention is a kind of shelter, and thousands of small hopeful things have stood in it today and been seen.
 
-Thank you for reading slowly when skimming would have been easier. Thank you for the sentence you noticed, the one that took somebody an hour. It was noticed. That matters more than the score.
+Thank you for reading slowly, down to the crossings-out and footnotes. Thank you for the sentence you noticed, the one that took somebody an hour. It was noticed. That matters more than the score.
 
 Now, before the next verdict: one breath. The stack will wait; it has waited all day, patient as paper. Rest in the middle of the reading, reader. You have earned the pause you give to every line but your own."""
 
